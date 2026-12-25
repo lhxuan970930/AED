@@ -1,0 +1,160 @@
+AED 急救練習　素材來源與授權
+本網站為獨立的成人急救教學模擬。FRx 與 SMART Pads II 等名稱僅供辨識機型。未經原廠、醫療機構或資料提供者認證，請遵循 119 與現場 AED 指示。
+
+3D anatomy
+
+assets/cardio.glb, assets/nerve.glb, assets/ribs.glb
+Adaptations of Z-Anatomy, including work by Gauthier Kervyn and contributors. Unity version by Lluís Vinent Juanico. Based in part on BodyParts3D, © The Database Center for Life Science (DBCLS), Japan.
+https://github.com/LluisV/Z-Anatomy/tree/PC-Version/Resources/Models/FBX
+https://www.z-anatomy.com/
+Changes include selection and cropping, remeshing and simplification, separation of external cardiac structures, joining contiguous great vessel segments, vertex masks and animated tissue materials.
+The original and these adapted 3D anatomical models are licensed under Creative Commons Attribution-ShareAlike 4.0 International.
+https://creativecommons.org/licenses/by-sa/4.0/
+
+assets/skin.glb
+Kristen Browne. 2024. 3D Reference Organ for Skin, Male, v1.3. HuBMAP Human Reference Atlas. DOI 10.48539/HBM527.FMBB.748
+https://lod.humanatlas.io/ref-organ/skin-male/v1.3/
+Based on Visible Human Male, National Library of Medicine. Cropped to head and upper torso, decimated and shaded for educational visualization. Licensed under Creative Commons Attribution 4.0 International.
+https://creativecommons.org/licenses/by/4.0/
+
+ECG data
+
+Contains information from PhysioNet, made available under the Open Data Commons Attribution License v1.0.
+https://opendatacommons.org/licenses/by/1-0/
+MIT-BIH Malignant Ventricular Ectopy Database, v1.0.0. Paul Albrecht, George Moody, Roger Mark. Record 422, channel 0, zero-based samples [399250,409250), 250 Hz.
+https://physionet.org/content/vfdb/1.0.0/
+Greenwald SD. Development and analysis of a ventricular fibrillation detector. M.S. thesis, MIT Dept. of Electrical Engineering and Computer Science, 1986.
+Moody G, Mark R. MIT-BIH Arrhythmia Database, v1.0.0 (2005). Record 100, MLII, samples [84300,91374), 360 Hz.
+https://physionet.org/content/mitdb/1.0.0/
+Moody GB, Mark RG. The impact of the MIT-BIH Arrhythmia Database. IEEE Eng Med Biol Mag. 2001, 20(3), 45–50.
+Pollard T et al. PhysioNet as a global platform for biomedical research. Nature Health, 2026. DOI 10.1038/s44360-026-00096-z.
+Excerpts have been trimmed, centered and scaled for display. The transition between recordings is an educational illustration, not a patient record. The simulator does not collect or transmit any learner recordings.
+
+Device, music and voice
+
+The educational 3D AED model and pads were built for this project with reference to the Philips HeartStart FRx Owner’s Manual (Edition 13), pages 7–13 and 35–39. The two original music tracks and the metronome and impact sound effects were created with Sound. The Mandarin training prompts were synthesized locally with Microsoft Hanhan Desktop. All prompts were written for this simulation.
+
+Rendering engine and fonts
+
+Three.js — MIT
+https://threejs.org/
+Noto Sans TC — SIL Open Font License 1.1. Subset for the characters used in this application.
+https://github.com/google/fonts/tree/main/ofl/notosanstc
+
+
+The MIT License
+
+Copyright © 2010-2026 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+
+Copyright 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
